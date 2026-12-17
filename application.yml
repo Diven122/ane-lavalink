@@ -47,7 +47,7 @@ lavalink:
     playerUpdateInterval: 5
     filters:                # only volume is needed by the bot
       volume: true
-      equalizer: false
+      equalizer: true
       karaoke: false
       timescale: false
       tremolo: false
